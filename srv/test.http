@@ -1,0 +1,3 @@
+GET    http://localhost:4004/odata/v4/catalog/fetchS4Data
+Content-Type: application/json
+Accept: application/json
